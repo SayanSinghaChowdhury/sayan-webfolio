@@ -1,0 +1,235 @@
+:root {
+	--color-gray: #7b7b7b;
+	--color-gray-rgb: 123, 123, 123;
+	--color-orange: #ff4928;
+	--color-white: #ffffff;
+	--color-black: #000000;
+	--font-primary: "Nova Mono", monospace;
+	--font-weight-bold: 900;
+	--spacing-section: 6.25rem;
+	--border-radius-pill: 2rem;
+	--border-radius-large: 2.5rem;
+	--transition-base: all 0.3s ease;
+}
+
+.header-padding {
+	padding-bottom: 6.25rem;
+}
+
+.img {
+	background-image: url(hero-bg.jpg);
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+
+	background-attachment: fixed;
+}
+
+a {
+	text-decoration: none;
+}
+
+.orange {
+	color: #ff4928;
+	
+}
+
+.bg {
+	background-color: #ff4928;
+}
+.bgb {
+	background-color: #000000;
+}
+.gray {
+	color: #7b7b7b;
+}
+.bgg {
+	background-color: #7b7b7b;
+}
+
+.famly {
+	font-family: monospace;
+}
+
+.fw {
+	font-weight: 900;
+}
+
+.shape {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #7b7b7b;
+	transition: 1s;
+	margin-top: 15px;
+	font-weight: 500;
+}
+.shapeone {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #7b7b7b;
+	transition: 1s;
+	margin-top: 15px;
+	font-weight: 500;
+	opacity: 0;
+}
+.shapetwo {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #7b7b7b;
+	transition: 1s;
+	margin-top: 15px;
+	font-weight: 500;
+	opacity: 0;
+}
+.shapethree {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #7b7b7b;
+	transition: 1s;
+	margin-top: 15px;
+	font-weight: 500;
+	opacity: 0;
+}
+.shapecustom {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 35%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #7b7b7b;
+	transition: 1s;
+	margin-top: 15px;
+	font-weight: 500;
+	opacity: 0;
+}
+
+.shapecustom:hover {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 35%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #7b7b7b;
+	transition: 1s;
+	margin-top: 15px;
+	font-weight: 500;
+}
+
+.shape:hover {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #ff4928;
+	transform: translateY(-2px);
+	transition: 20ms;
+	font-weight: 500;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+}
+.shapeone:hover {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #ff4928;
+	transform: translateY(-2px);
+	transition: 20ms;
+	font-weight: 500;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.shapetwo:hover {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #ff4928;
+	transform: translateY(-2px);
+	transition: 20ms;
+	font-weight: 500;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.shapethree:hover {
+	padding: 1.5vh;
+	background-color: var(--color-white);
+	width: 20%;
+	text-align: center;
+	border-radius: 25px;
+	border: 1px solid #ff4928;
+	transform: translateY(-2px);
+	transition: 20ms;
+	font-weight: 500;
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.tracking-050 {
+	letter-spacing: 0.2rem;
+}
+
+.animated-bar-under {
+	height: 2vh;
+
+	width: 100%;
+	background-color: #201f1f;
+	border-radius: 35px;
+}
+
+.animated-barone {
+	height: 2vh;
+	width: 9%;
+	background-color: #ff4928;
+
+	border-radius: 35px ;
+}
+.animated-bartwo {
+	height: 2vh;
+	width: 5%;
+	background-color: #ff4928;
+	
+	border-radius: 35px ;
+}
+.animated-barthree {
+	height: 2vh;
+	width: 8%;
+	background-color: #ff4928;
+border-radius: 35px ;
+}
+.animated-barfour {
+	height: 2vh;
+	width: 13%;
+	background-color: #ff4928;
+	border-radius: 35px ;
+}
+
+.borderc {
+	border: 1px solid #7b7b7bbb;
+}
+
+.pbc {
+	padding-bottom: 5rem;
+}
+
+.size {
+	height: 63vh;
+	width: 100%;
+}
+
+.catch{
+	animation-duration: 2s;
+
+}
